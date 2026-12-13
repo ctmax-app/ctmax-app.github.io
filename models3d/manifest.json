@@ -2,8 +2,8 @@
  "models": {
   "brain": {
    "file": "brain_viewer.html",
-   "bytes": 6631623,
-   "sha256": "3986a1258139a658ec5ee1ac65a20332fb84e678aa4b56b80e99dac2ceea3854"
+   "bytes": 6632062,
+   "sha256": "55549a577c04afaf452d6e560324b281f5c2506601d851b1a90e1853d927bbe8"
   },
   "cell": {
    "file": "cell_viewer.html",
@@ -12,8 +12,8 @@
   },
   "digestive": {
    "file": "digestive_viewer.html",
-   "bytes": 6380977,
-   "sha256": "bb9eb7c16b9edad901019a2328819dd692bc16e3d723f6d0ffaeaf00cf0f8620"
+   "bytes": 6381416,
+   "sha256": "70820dcac9f340ca4befe0eac294e1ac39d0063ccd8be8bb1b3aaea76d54e82d"
   },
   "dna": {
    "file": "dna_viewer.html",
@@ -27,8 +27,8 @@
   },
   "heart": {
    "file": "heart_viewer.html",
-   "bytes": 6289529,
-   "sha256": "29d66bbca703d7d11ce515fa7a67fb249155f51334ccb075c45ed201c398ce2b"
+   "bytes": 6289968,
+   "sha256": "02330e56dfaf68002e870a303c71dd536a20808fb1f012a2333972bbcbba0791"
   },
   "kidney": {
    "file": "kidney_viewer.html",
@@ -37,8 +37,8 @@
   },
   "lungs": {
    "file": "lungs_viewer.html",
-   "bytes": 6557420,
-   "sha256": "de0dcd256cc54fd9cd9c5a08219165f011898ee7a205e6f789690f3a22292317"
+   "bytes": 6557859,
+   "sha256": "cf7e22226a6dee20318b61ae700f8b50a9b0de9fa42d9d1c041fa11d392c556c"
   },
   "neuron": {
    "file": "neuron_viewer.html",
